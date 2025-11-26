@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+  }
+  
+  body {
+    background: #f0f3f9;
+    padding: 40px;
+    color: #1c1c1c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* ---------- Update Button (Top Right) ---------- */
+  .updateButtonContainer {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+  }
+  
+  .updateButtonContainer button {
+    background: #ff8c00;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.25s;
+    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.35);
+  }
+  
+  .updateButtonContainer button:hover {
+    background: #e67a00;
+    transform: translateY(-2px);
+  }
+  
+  /* ---------- Page Title ---------- */
+  h1 {
+    margin-top: 70px;
+    font-size: 34px;
+    font-weight: 800;
+    color: #1b1b1b;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  /* ---------- Filters Section ---------- */
+  label {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  #categoryFilter {
+    padding: 10px 14px;
+    margin-left: 10px;
+    margin-right: 20px;
+    border: 1px solid #c9c9c9;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  #categoryFilter:hover,
+  #categoryFilter:focus {
+    border-color: #0078ff;
+    box-shadow: 0 0 8px rgba(0, 120, 255, 0.35);
+  }
+  
+  /* ---------- Sort Button ---------- */
+  #sortButton {
+    background: #0078ff;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s;
+    box-shadow: 0 5px 15px rgba(0, 120, 255, 0.35);
+  }
+  
+  #sortButton:hover {
+    background: #005fcc;
+    transform: translateY(-2px);
+  }
+  
+  /* ---------- Inventory Table Container ---------- */
+  table {
+    border-collapse: collapse;
+    width: 95%;
+    max-width: 1000px;
+    margin-top: 30px;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow:
+      0 10px 25px rgba(0,0,0,0.07),
+      0 4px 12px rgba(0,0,0,0.05);
+  }
+  
+  /* ---------- Table Head ---------- */
+  thead {
+    background: #3742fa;
+    color: white;
+  }
+  
+  thead th {
+    padding: 15px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Prevent last header border */
+  thead th:last-child {
+    border-right: none;
+  }
+  
+  /* ---------- Table Rows ---------- */
+  tbody tr {
+    transition: 0.25s;
+  }
+  
+  tbody tr:nth-child(even) {
+    background: #f7f9fc;
+  }
+  
+  /* Hover Effect */
+  tbody tr:hover {
+    background: #e6f0ff;
+    transform: scale(1.01);
+  }
+  
+  /* ---------- Table Data ---------- */
+  td {
+    padding: 14px;
+    font-size: 14px;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* ---------- Stock Column Highlight ---------- */
+  td:nth-child(6) {
+    font-weight: 700;
+    color: #1e8a3a;
+  }
+  
+  /* Low stock styling */
+  .low-stock {
+    color: #d10000 !important;
+    font-weight: 800;
+  }
+  
+  /* ---------- Responsive ---------- */
+  @media (max-width: 600px) {
+    table {
+      width: 100%;
+    }
+  
+    td, th {
+      padding: 10px;
+    }
+  
+    h1 {
+      font-size: 26px;
+    }
+  
+    #categoryFilter {
+      margin-bottom: 10px;
+    }
+  }
+  

@@ -1,0 +1,242 @@
+[
+    {
+        "name": "Apples",
+        "category": "Fruits",
+        "price": 120,
+        "unit": "kg",
+        "description": "Fresh and crisp apples.",
+        "quantity": 100
+    },
+    {
+        "name": "Bananas",
+        "category": "Fruits",
+        "price": 60,
+        "unit": "dozen",
+        "description": "Ripe yellow bananas.",
+        "quantity": 50
+    },
+    {
+        "name": "Mangoes",
+        "category": "Fruits",
+        "price": 130,
+        "unit": "kg",
+        "description": "add",
+        "quantity": 20
+    },
+    {
+        "name": "Potatoes",
+        "category": "Vegetables",
+        "price": 40,
+        "unit": "kg",
+        "description": "Fresh farm potatoes.",
+        "quantity": 200
+    },
+    {
+        "name": "Onions",
+        "category": "Vegetables",
+        "price": 50,
+        "unit": "kg",
+        "description": "Red onions.",
+        "quantity": 150
+    },
+    {
+        "name": "Tomatoes",
+        "category": "Vegetables",
+        "price": 45,
+        "unit": "kg",
+        "description": "Juicy red tomatoes.",
+        "quantity": 120
+    },
+    {
+        "name": "Spinach",
+        "category": "Vegetables",
+        "price": 50,
+        "unit": "kg",
+        "description": "",
+        "quantity": 20
+    },
+    {
+        "name": "Milk",
+        "category": "Dairy",
+        "price": 60,
+        "unit": "liter",
+        "description": "Fresh cow milk.",
+        "quantity": 60
+    },
+    {
+        "name": "Curd",
+        "category": "Dairy",
+        "price": 80,
+        "unit": "kg",
+        "description": "Homemade style curd.",
+        "quantity": 40
+    },
+    {
+        "name": "Paneer",
+        "category": "Dairy",
+        "price": 300,
+        "unit": "kg",
+        "description": "Soft cottage cheese.",
+        "quantity": 25
+    },
+    {
+        "name": "Bread",
+        "category": "Bakery",
+        "price": 40,
+        "unit": "loaf",
+        "description": "Freshly baked bread.",
+        "quantity": 70
+    },
+    {
+        "name": "Biscuits",
+        "category": "Snacks",
+        "price": 30,
+        "unit": "pack",
+        "description": "Crunchy glucose biscuits.",
+        "quantity": 90
+    },
+    {
+        "name": "Chips",
+        "category": "Snacks",
+        "price": 20,
+        "unit": "pack",
+        "description": "Potato chips.",
+        "quantity": 120
+    },
+    {
+        "name": "Rice",
+        "category": "Staples",
+        "price": 70,
+        "unit": "kg",
+        "description": "new stock",
+        "quantity": 500
+    },
+    {
+        "name": "Wheat Flour",
+        "category": "Staples",
+        "price": 55,
+        "unit": "kg",
+        "description": "Whole wheat atta.",
+        "quantity": 250
+    },
+    {
+        "name": "Sugar",
+        "category": "Staples",
+        "price": 45,
+        "unit": "kg",
+        "description": "Refined white sugar.",
+        "quantity": 180
+    },
+    {
+        "name": "Salt",
+        "category": "Staples",
+        "price": 20,
+        "unit": "kg",
+        "description": "Iodized salt.",
+        "quantity": 200
+    },
+    {
+        "name": "Tea Powder",
+        "category": "Beverages",
+        "price": 250,
+        "unit": "kg",
+        "description": "Strong Assam tea.",
+        "quantity": 50
+    },
+    {
+        "name": "Coffee Powder",
+        "category": "Beverages",
+        "price": 400,
+        "unit": "kg",
+        "description": "South Indian filter coffee.",
+        "quantity": 40
+    },
+    {
+        "name": "Soft Drinks",
+        "category": "Beverages",
+        "price": 40,
+        "unit": "bottle",
+        "description": "Carbonated cold drink.",
+        "quantity": 100
+    },
+    {
+        "name": "Cooking Oil",
+        "category": "Staples",
+        "price": 150,
+        "unit": "liter",
+        "description": "Refined sunflower oil.",
+        "quantity": 80
+    },
+    {
+        "name": "Masala Powder",
+        "category": "Spices",
+        "price": 200,
+        "unit": "kg",
+        "description": "Mixed Indian spices.",
+        "quantity": 60
+    },
+    {
+        "name": "Turmeric",
+        "category": "Spices",
+        "price": 120,
+        "unit": "kg",
+        "description": "Pure turmeric powder.",
+        "quantity": 70
+    },
+    {
+        "name": "Chili Powder",
+        "category": "Spices",
+        "price": 180,
+        "unit": "kg",
+        "description": "Hot red chili powder.",
+        "quantity": 65
+    },
+    {
+        "name": "Detergent",
+        "category": "Household",
+        "price": 100,
+        "unit": "pack",
+        "description": "Washing powder.",
+        "quantity": 90
+    },
+    {
+        "name": "Soap",
+        "category": "Household",
+        "price": 40,
+        "unit": "bar",
+        "description": "Bathing soap.",
+        "quantity": 150
+    },
+    {
+        "name": "Shampoo",
+        "category": "Personal Care",
+        "price": 120,
+        "unit": "bottle",
+        "description": "Herbal shampoo.",
+        "quantity": 70
+    },
+    {
+        "name": "Toothpaste",
+        "category": "Personal Care",
+        "price": 90,
+        "unit": "tube",
+        "description": "Fluoride toothpaste.",
+        "quantity": 85
+    },
+    {
+        "name": "Eggs",
+        "category": "Dairy",
+        "price": 70,
+        "unit": "dozen",
+        "description": "Farm fresh eggs.",
+        "quantity": 60
+    },
+    {
+        "name": "Chicken",
+        "category": "Meat",
+        "price": 250,
+        "unit": "kg",
+        "description": "Fresh broiler chicken.",
+        "quantity": 40
+    }
+]
